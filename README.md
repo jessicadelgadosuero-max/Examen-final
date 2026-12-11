@@ -118,7 +118,9 @@ En esta captura se muestra el mensaje de confirmación antes de cerrar la aplica
 # Sistema que se utilizó:
 
 Visual Studio Community.
+
 Lenguaje de programación C#.
+
 Windows Forms .NET.
 
 
