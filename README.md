@@ -19,7 +19,7 @@
 
 1. Estado inicial del formulario:
    
-   <img width="975" height="487" alt="image" src="https://github.com/user-attachments/assets/d435b599-e47a-4c01-bf9f-67dac6c4aeb5" />
+   <img width="1032" height="527" alt="image" src="https://github.com/user-attachments/assets/5beca036-3d16-4076-9b72-9d30d2820fba" />
 
 
 3. Cálculo realizado:
@@ -30,9 +30,14 @@
 
 
 
-5. Mensaje de validación:
+4. Mensaje de validación:
 
 <img width="1376" height="592" alt="image" src="https://github.com/user-attachments/assets/e8dfba92-cc3f-4877-90a9-4e9ee897a54b" />
+
+5. Salida del programa:
+
+   <img width="1707" height="585" alt="image" src="https://github.com/user-attachments/assets/d69796a3-35eb-4bb7-906f-98fa79b63d13" />
+
 
 
 
